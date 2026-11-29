@@ -148,5 +148,6 @@ footer.site b{color:var(--ink);font-weight:600}
 .sports .coord{display:block;margin-top:6px;padding-top:10px;border-top:1px solid rgba(212,181,106,.4);font-size:13px;color:var(--muted)}
 .sports .coord a{color:var(--ink);text-decoration:underline}
 
-.sports .ico{display:flex;align-items:center;justify-content:center;width:112px;height:112px;border-radius:50%;background:#e6e9f7;box-shadow:0 0 0 3px var(--gold);margin-bottom:8px}
+.sports > div{text-align:center}
+.sports .ico{justify-self:center;display:flex;align-items:center;justify-content:center;width:112px;height:112px;border-radius:50%;background:#e6e9f7;box-shadow:0 0 0 3px var(--gold);margin-bottom:8px}
 .sports .ico img{width:104px;height:104px}
