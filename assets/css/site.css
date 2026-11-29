@@ -143,7 +143,10 @@ footer.site b{color:var(--ink);font-weight:600}
 @media (max-width:860px){.evgrid.three,.evgrid.two{grid-template-columns:1fr}}
 
 .facts.sports{grid-template-columns:repeat(2,1fr);row-gap:16px}
-.sports div{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:6px}
+.sports > div{display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:6px}
 .sports .desc{display:block}
 .sports .coord{display:block;margin-top:6px;padding-top:10px;border-top:1px solid rgba(212,181,106,.4);font-size:13px;color:var(--muted)}
 .sports .coord a{color:var(--ink);text-decoration:underline}
+
+.sports .ico{display:flex;align-items:center;justify-content:center;width:112px;height:112px;border-radius:50%;background:#e6e9f7;box-shadow:0 0 0 3px var(--gold);margin-bottom:8px}
+.sports .ico img{width:104px;height:104px}
