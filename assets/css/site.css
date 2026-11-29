@@ -141,3 +141,9 @@ footer.site b{color:var(--ink);font-weight:600}
 .ev .meta span+span{background:transparent;color:var(--gold);border:1px solid var(--gold)}
 .ev p{font-size:15px}
 @media (max-width:860px){.evgrid.three,.evgrid.two{grid-template-columns:1fr}}
+
+.facts.sports{grid-template-columns:repeat(2,1fr);row-gap:16px}
+.sports div{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:6px}
+.sports .desc{display:block}
+.sports .coord{display:block;margin-top:6px;padding-top:10px;border-top:1px solid rgba(212,181,106,.4);font-size:13px;color:var(--muted)}
+.sports .coord a{color:var(--ink);text-decoration:underline}
